@@ -1,0 +1,8 @@
+extends: theme-check:recommended
+require:
+  - ./cr-theme-check.js
+
+CRThemeCheckRuntime:
+  enabled: true
+  severity: error
+

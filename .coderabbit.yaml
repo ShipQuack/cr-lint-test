@@ -1,5 +1,5 @@
 reviews:
-  review_details: true
   tools:
-    rubocop:
+    shopifyThemeCheck:
       enabled: true
+
