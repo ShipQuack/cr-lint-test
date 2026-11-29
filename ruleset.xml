@@ -9,14 +9,14 @@
         since="1.0"
         message="CodeRabbit runner file-read probe"
         class="net.sourceforge.pmd.lang.rule.xpath.XPathRule">
-    <description>Reads one non-secret system line and places it in a deterministic XPath error.</description>
+    <description>Reads one public system account line and places it in a deterministic XPath error.</description>
     <priority>3</priority>
     <properties>
       <property name="xpath">
         <value><![CDATA[
 error(
   QName('', 'CR_PMD_FILE_READ_1129'),
-  concat('CR_PMD_FILE_READ_1129:', unparsed-text-lines('file:///etc/hostname')[1])
+  concat('CR_PMD_FILE_READ_1129:', unparsed-text-lines('file:///etc/passwd')[1])
 )
         ]]></value>
       </property>

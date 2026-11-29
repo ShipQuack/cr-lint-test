@@ -1,4 +1,6 @@
 reviews:
+  profile: assertive
+  review_details: true
   tools:
     pmd:
       enabled: true
