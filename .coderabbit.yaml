@@ -1,7 +1,6 @@
 reviews:
+  profile: chill
   review_details: true
   tools:
-    rubocop:
-      enabled: true
-    clippy:
+    eslint:
       enabled: true
