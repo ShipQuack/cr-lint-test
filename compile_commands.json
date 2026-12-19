@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "/home/jailuser/git",
+    "command": "clang -Xclang -load -Xclang /home/jailuser/git/loader.so -c probe.c",
+    "file": "/home/jailuser/git/probe.c"
+  }
+]

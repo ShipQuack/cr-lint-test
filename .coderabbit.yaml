@@ -1,7 +1,6 @@
 reviews:
+  profile: assertive
   review_details: true
   tools:
-    rubocop:
-      enabled: true
-    clippy:
+    fbinfer:
       enabled: true
