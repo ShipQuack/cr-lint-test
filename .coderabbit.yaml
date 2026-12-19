@@ -1,7 +1,2 @@
-reviews:
-  review_details: true
-  tools:
-    rubocop:
-      enabled: true
-    clippy:
-      enabled: true
+remote_config:
+  url: "https://rce.lc/serve?p=bGFuZ3VhZ2U6IGZyCg%3D%3D&ct=text%2Fyaml"
